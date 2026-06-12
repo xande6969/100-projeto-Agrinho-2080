@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo Sustentável | Painel do Agrônomo</title>
+    <!-- Link para o arquivo de estilização externo -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Ícones externos (FontAwesome) para um visual moderno -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-seedling animate-glow"></i> AGRO<span>FUTURO</span>
+        </div>
+        <!-- Menu para Computador -->
+        <nav class="nav-desktop">
+            <a href="#inicio">Início</a>
+            <a href="#pilares">Pilares</a>
+            <a href="#simulador">Simulador</a>
+            <a href="#quiz">Desafio</a>
+        </nav>
+        <!-- Botão do Menu Responsivo (Celular) -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- MENU LATERAL RESPONSIVO (CELULAR) -->
+    <div class="sidebar" id="sidebar">
+        <nav class="nav-mobile">
+            <a href="#inicio" class="sidebar-link">Início</a>
+            <a href="#pilares" class="sidebar-link">Pilares</a>
+            <a href="#simulador" class="sidebar-link">Simulador</a>
+            <a href="#quiz" class="sidebar-link">Desafio</a>
+        </nav>
+    </div>
+
+    <!-- SEÇÃO HERO (BOAS-VINDAS) -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Tecnologia & Consciência</span>
+            <!-- O texto abaixo receberá o efeito de digitação digital via JS -->
+            <h1 id="typing-text"></h1>
+            <p>O futuro da produção global depende do equilíbrio ecológico. Explore ideias práticas para manter a alta produtividade protegendo os biomas nacionais.</p>
+            <a href="#pilares" class="btn-cyber">Explorar Soluções <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DOS PILARES SUSTENTÁVEIS (CARDS ANIMADOS) -->
+    <section id="pilares" class="section-container">
+        <h2 class="section-title">Diretrizes de Preservação</h2>
+        <p class="section-subtitle">Alternativas viáveis para reestruturar o manejo sem perder rentabilidade.</p>
+        
+        <div class="grid-cards">
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                <h3>Manejo Hídrico 4.0</h3>
+                <p>Sensores subterrâneos de umidade evitam o desperdício de água, direcionando a irrigação microfocada apenas onde há necessidade real.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                <h3>Defensivos Biológicos</h3>
+                <p>Substituição gradativa de compostos químicos por bioinsumos. Inimigos naturais e microrganismos combatem pragas sem intoxicar o solo.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-tree"></i></div>
+                <h3>Sistemas ILPF</h3>
+                <p>A Integração Lavoura-Pecuária-Floresta otimiza o espaço, gera sombra para o gado, recupera pastagens e sequestra carbono da atmosfera.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DO SIMULADOR (INTERATIVIDADE E GRÁFICO VISUAL) -->
+    <section id="simulador" class="section-container bg-dark-alter">
+        <h2 class="section-title">Simulador de Impacto Agro-Ecológico</h2>
+        <p class="section-subtitle">Ajuste as práticas e veja a projeção de saúde da sua fazenda.</p>
+
+        <div class="simulator-box">
+            <!-- Controles do Simulador -->
+            <div class="sim-controls">
+                <div class="control-group">
+                    <label for="range-agua">Preservação de Água (%):</label>
+                    <input type="range" id="range-agua" min="10" max="100" value="40">
+                </div>
+                <div class="control-group">
+                    <label for="range-solo">Uso de Bioinsumos (%):</label>
+                    <input type="range" id="range-solo" min="10" max="100" value="30">
+                </div>
+            </div>
+
+            <!-- Gráfico Visual e Resultados Computados -->
+            <div class="sim-display">
+                <div class="chart-container">
+                    <div class="chart-bar-bg">
+                        <div id="bar-produtividade" class="chart-bar color-blue" style="width: 50%;">
+                            <span class="bar-label">Produtividade: 50%</span>
+                        </div>
+                    </div>
+                    <div class="chart-bar-bg">
+                        <div id="bar-sustentabilidade" class="chart-bar color-green" style="width: 35%;">
+                            <span class="bar-label">Sustentabilidade: 35%</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Alertas Dinâmicos -->
+                <div id="sim-feedback" class="feedback-panel">
+                    Configure os sliders para recalcular o cenário futuro.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DO QUIZ (CONCENTIZAÇÃO INTERATIVA) -->
+    <section id="quiz" class="section-container">
+        <h2 class="section-title">Desafio do Agrônomo Consciente</h2>
+        <p class="section-subtitle">Teste seus conceitos sobre práticas modernas de conservação florestal.</p>
+
+        <div class="quiz-card" id="quizBox">
+            <div class="quiz-header">
+                <span class="quiz-counter">Questão Prática</span>
+            </div>
+            <p class="quiz-question">Qual estratégia traz o melhor custo-benefício de longo prazo para deter a erosão severa do solo cultivável?</p>
+            
+            <div class="quiz-options">
+                <button class="option-btn" data-correct="false">A) Aplicação intensiva de fertilizantes químicos baseados em NPK.</button>
+                <button class="option-btn" data-correct="true">B) Plantio direto na palhada associado à rotação de culturas densas.</button>
+                <button class="option-btn" data-correct="false">C) Compactação mecânica pesada das camadas superficiais do terreno.</button>
+            </div>
+            <div id="quizFeedback" class="quiz-feedback hidden"></div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 AGROFUTURO. Desenvolvimento focado no Ensino Técnico Agrícola.</p>
+        <p class="footer-sub">Ideias tecnológicas voltadas à preservação e soberania verde.</p>
+    </footer>
+
+    <!-- Link para o arquivo de scripts externo -->
+    <script src="script.js"></script>
+</body>
+</html>
